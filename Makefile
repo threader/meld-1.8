@@ -102,7 +102,7 @@ install: $(addsuffix .install,$(SPECIALS)) meld.desktop meld.xml
 	install -m 644 data/theme/dark/Frame-Gap/* \
 		$(DESTDIR)$(sharedir_)/theme/dark/Frame-Gap
 	install -m 644 data/theme/dark/Handles/* \
-		$(DESTDIR)$(sharedir_)/theme/dark/Handels
+		$(DESTDIR)$(sharedir_)/theme/dark/Handles
 	install -m 644 data/theme/dark/Lines/* \
 		$(DESTDIR)$(sharedir_)/theme/dark/Lines
 	install -m 644 data/theme/dark/ListHeaders/* \
